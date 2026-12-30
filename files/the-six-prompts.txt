@@ -1,0 +1,62 @@
+THE SIX PROMPTS — SOPs a First-Timer Can Follow
+Free download pack. Copy-ready plain text: paste each prompt into any chat-based AI tool,
+or read it as a checklist and do the same work by hand — every step in this book works without AI.
+Each prompt states exactly what it produces; none of them invents content.
+If the input does not contain it, the output must not either.
+
+========================================================================
+PROMPT 1 — NARRATION CLEANUP
+========================================================================
+Supports Chapter 4, Step 2. Input: the raw transcript of a work narration.
+
+Clean up the following narration transcript. Remove filler words, false starts, and repetitions. Break the text into short segments at each change of action. Preserve the speaker's exact wording for every judgment, reason, and number. Do not add, infer, or correct anything. Where a passage is unclear or inaudible, mark it [unclear] instead of guessing. Output the cleaned, segmented transcript only.
+
+You get: a cleaned transcript, segmented by action, with unclear passages flagged rather than filled in.
+
+========================================================================
+PROMPT 2 — STEP EXTRACTION
+========================================================================
+Supports Chapter 4, Step 2. Input: a cleaned narration transcript (Prompt 1's output).
+
+From the following transcript, extract the performer's actions as an ordered step list. One action per step, each step starting with a verb, in the order performed. Do not add steps the performer did not describe. Wherever the performer expresses a judgment, a condition, or a reason ("usually," "if," "depends," "because"), copy that phrase verbatim into a separate FLAGS list under the step it belongs to. Output the step list, then the flags list.
+
+You get: an ordered, one-action-per-step draft, plus a verbatim flags list — your Step 3 interview agenda.
+
+========================================================================
+PROMPT 3 — DECISION-POINT QUESTIONS
+========================================================================
+Supports Chapter 4, Step 3, and Chapter 6. Input: one flagged phrase, with its step.
+
+The following phrase comes from a procedure draft and contains an unstated judgment. Produce: (1) interview questions that would reveal what the performer actually looks at when making this judgment — ask about specific occasions, not general rules; (2) the candidate conditions the performer might be using, phrased in the performer's own terms, as raw material for a condition table (condition → action → how to tell). Do not decide which conditions are correct, do not score or rank anything, and do not invent conditions the performer has not mentioned.
+
+You get: interview questions, and condition-table raw material only — no verdicts, no scores, no rankings.
+
+========================================================================
+PROMPT 4 — EXCEPTION SWEEP
+========================================================================
+Supports Chapter 4, Step 3. Input: a step list for one process.
+
+For the following procedure, list the exception cases an experienced performer would know about: for each step, what can be missing, wrong, late, damaged, or different from the normal case? Output a list of exception → how you would notice it → handling, with the handling phrased as a question to confirm with the performer or owner wherever the input does not already state it. List exception cases and their handling only; do not rewrite the procedure, and do not add steps.
+
+You get: an exception–handling list to confirm with the performer — nothing else.
+
+========================================================================
+PROMPT 5 — FIRST-TEST QUESTION BUILDER
+========================================================================
+Supports Chapter 4, Step 4. Input: a draft SOP.
+
+The following draft procedure will be tested by a person who has never done this job, supervised silently. Produce an observation and question list for the supervisor: for each step, what to watch for (hesitation, re-reading, workarounds, skipped checks), and the questions to ask the tester afterwards about each place they slowed down or guessed. Produce the observation and question list only. Do not perform the test, do not simulate the tester's answers, and do not predict where the tester will fail.
+*First-time testing must be supervised. Stop if safety, money, personal data, or a customer is at risk. Never use it for tasks listed as out of scope.*
+
+You get: a watch-list and an after-test question list. The test itself is done by a real first-timer, on real work — never by the tool.
+
+First-time testing must be supervised. Stop if safety, money, personal data, or a customer is at risk. Never use it for tasks listed as out of scope.
+
+========================================================================
+PROMPT 6 — REVISION DIFF
+========================================================================
+Supports Chapter 4, Step 4, and Chapter 8. Input: two versions of the same SOP.
+
+Compare the following two versions of the same procedure. List every difference: field changed, what the old text said, what the new text says, and the effect of the change on the person doing the job. List differences only, in document order. Do not judge which version is better, and do not propose further changes.
+
+You get: a change list with doer-impact notes — ready to paste into the SOP's revision record.
